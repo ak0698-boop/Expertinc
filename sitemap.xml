@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://expertinc.in/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://expertinc.in/products.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-</urlset>
+  <url><loc>https://expertinc.in/</loc></url>
+  <url><loc>https://expertinc.in/products.html</loc></url>
+  <url><loc>https://expertinc.in/servers.html</loc></url>
+  <url><loc>https://expertinc.in/storage.html</loc></url>
+  <url><loc>https://expertinc.in/firewall.html</loc></url>
+  <url><loc>https://expertinc.in/endpoint.html</loc></url>
+  <url><loc>https://expertinc.in/networking.html</loc></url>
+  <url><loc>https://expertinc.in/computers.html</loc></url>
+  <url><loc>https://expertinc.in/software.html</loc></url>
+  <url><loc>https://expertinc.in/renewals.html</loc></url>
+  <url><loc>https://expertinc.in/it-services.html</loc></url>
+  <url><loc>https://expertinc.in/cyber-security.html</loc></url>
+  <url><loc>https://expertinc.in/contact.html</loc></url>
+  <url><loc>https://expertinc.in/blog.html</loc></url>
+  <url><loc>https://expertinc.in/server-sizing.html</loc></url>
+  <url><loc>https://expertinc.in/nas-backup.html</loc></url>
+  <url><loc>https://expertinc.in/firewall-renewal.html</loc></url>
+  <url><loc>https://expertinc.in/privacy.html</loc></url>
+<url><loc>https://expertinc.in/vapt.html</loc></url><url><loc>https://expertinc.in/industries.html</loc></url><url><loc>https://expertinc.in/thin-clients.html</loc></url></urlset>

@@ -1,0 +1,4 @@
+# Expert Inc. Website 2.0
+Upload contents (not enclosing folder) to a test branch first. Preview using a local HTTP server: `python -m http.server 8000` from this folder. Open http://localhost:8000. Preserve CNAME and Google verification file. After testing, merge to the GitHub Pages publishing branch. Submit sitemap.xml in Search Console.
+
+Original admin.html, support.html, manifests and sw.js are unchanged. Firebase permissions and live ticket workflows are not verified. Public enquiry form retains original FormSubmit recipient; verify actual email delivery before launch. Images are original generic SVG illustrations, not manufacturer photographs. Brand availability, licensing and nationwide delivery terms require confirmation. No authorization claims or prices are invented. Review privacy notice and service scope before publication.
