@@ -92,19 +92,76 @@ document.addEventListener('click', function(e) {
 </script>
 
 <script id="expert-enquiry-tracking">
-document.addEventListener('submit', function(e) {
-    if (!e.target.matches('form[action*="formsubmit.co"]')) return;
+document.addEventListener("DOMContentLoaded", function () {
+    const form = document.querySelector('form[action*="formsubmit.co"]');
+    if (!form) return;
 
-    try {
-        sessionStorage.removeItem('expert_enquiry_pending');
+    const button = form.querySelector('button');
+    const originalText = button.textContent;
 
-        if (
-            localStorage.getItem('expertinc_analytics_consent') === 'accepted' &&
-            typeof window.gtag === 'function'
-        ) {
-            sessionStorage.setItem('expert_enquiry_pending', '1');
+    const honey = document.createElement("input");
+    honey.type = "text";
+    honey.name = "_honey";
+    honey.style.display = "none";
+    honey.tabIndex = -1;
+    honey.autocomplete = "off";
+    form.appendChild(honey);
+
+    const status = document.createElement("p");
+    status.setAttribute("role", "status");
+    status.style.marginTop = "12px";
+    form.appendChild(status);
+
+    form.addEventListener("submit", async function(e) {
+        e.preventDefault();
+        if (button.disabled) return;
+
+        button.disabled = true;
+        button.textContent = "Sending...";
+        status.textContent = "Please wait...";
+
+        try {
+            sessionStorage.removeItem("expert_enquiry_pending");
+        } catch (_) {}
+
+        try {
+            const data = new FormData(form);
+            data.set("_captcha", "false");
+            data.delete("_next");
+
+            const response = await fetch(
+                "https://formsubmit.co/ajax/sales@expertinc.co.in",
+                {
+                    method: "POST",
+                    headers: { "Accept": "application/json" },
+                    body: data
+                }
+            );
+
+            const result = await response.json();
+
+            if (!response.ok ||
+                String(result.success) !== "true") {
+                throw new Error("Submission failed");
+            }
+
+            try {
+                if (
+                    localStorage.getItem("expertinc_analytics_consent") === "accepted"
+                ) {
+                    sessionStorage.setItem("expert_enquiry_pending", "1");
+                }
+            } catch (_) {}
+
+            window.location.href = "/thank-you.html";
+
+        } catch (error) {
+            status.textContent =
+                "Submission could not be confirmed. Please contact us by email or WhatsApp before retrying.";
+            button.disabled = false;
+            button.textContent = originalText;
         }
-    } catch(err) {}
+    });
 });
 </script>
 </body></html>
