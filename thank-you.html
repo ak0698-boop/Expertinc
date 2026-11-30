@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, follow">
+<title>Thank You | Expert Inc.</title>
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZP5SQHZ562"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-ZP5SQHZ562');
+
+try {
+    if (sessionStorage.getItem('expert_enquiry_pending') === '1') {
+        sessionStorage.removeItem('expert_enquiry_pending');
+        gtag('event', 'generate_lead', {
+            lead_source: 'website_enquiry'
+        });
+    }
+} catch(e) {}
+</script>
+
+<style>
+*{box-sizing:border-box}
+body{
+    margin:0;
+    background:#f4f7fb;
+    font-family:Arial,sans-serif;
+    color:#172b45;
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:24px;
+}
+.card{
+    background:white;
+    max-width:650px;
+    width:100%;
+    padding:45px 30px;
+    border-radius:16px;
+    box-shadow:0 10px 40px #172b4515;
+    text-align:center;
+}
+.check{
+    background:#e8f7ee;
+    color:#16803d;
+    width:80px;
+    height:80px;
+    border-radius:50%;
+    margin:25px auto;
+    font-size:48px;
+    line-height:80px;
+}
+h1{font-size:30px}
+p{line-height:1.7;color:#526174}
+.brand{font-size:25px;font-weight:bold}
+.btn{
+    display:inline-block;
+    padding:14px 24px;
+    background:#123c69;
+    color:white;
+    text-decoration:none;
+    border-radius:7px;
+    margin:15px 5px;
+}
+a{color:#123c69}
+</style>
+</head>
+<body>
+<div class="card">
+<div class="brand">EXPERT INC.</div>
+<p>Enterprise IT &amp; Cybersecurity Solutions</p>
+<div class="check">&#10003;</div>
+<h1>Thank You for Your Enquiry!</h1>
+<p>Your enquiry has been submitted successfully.
+Our team will contact you shortly regarding your requirements.</p>
+<a class="btn" href="/">Return to Homepage</a>
+<a class="btn" href="/products.html">Explore Products</a>
+<hr>
+<p>Need immediate assistance?</p>
+<p>
+<a href="tel:+919718270873">+91 97182 70873</a><br>
+<a href="mailto:sales@expertinc.co.in">sales@expertinc.co.in</a>
+</p>
+</div>
+</body>
+</html>
