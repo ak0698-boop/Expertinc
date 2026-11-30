@@ -6,22 +6,8 @@
 <meta name="robots" content="noindex, follow">
 <title>Thank You | Expert Inc.</title>
 
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZP5SQHZ562"></script>
-<script>
-window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());
-gtag('config', 'G-ZP5SQHZ562');
 
-try {
-    if (sessionStorage.getItem('expert_enquiry_pending') === '1') {
-        sessionStorage.removeItem('expert_enquiry_pending');
-        gtag('event', 'generate_lead', {
-            lead_source: 'website_enquiry'
-        });
-    }
-} catch(e) {}
-</script>
+
 
 <style>
 *{box-sizing:border-box}
@@ -69,7 +55,7 @@ p{line-height:1.7;color:#526174}
 }
 a{color:#123c69}
 </style>
-</head>
+<script src="/assets/expert-consent.js"></script></head>
 <body>
 <div class="card">
 <div class="brand">EXPERT INC.</div>
@@ -87,5 +73,22 @@ Our team will contact you shortly regarding your requirements.</p>
 <a href="mailto:sales@expertinc.co.in">sales@expertinc.co.in</a>
 </p>
 </div>
+<script id="expert-conversion-tracking">
+try {
+    var pending = sessionStorage.getItem('expert_enquiry_pending');
+
+    sessionStorage.removeItem('expert_enquiry_pending');
+
+    if (
+        pending === '1' &&
+        localStorage.getItem('expertinc_analytics_consent') === 'accepted' &&
+        typeof window.gtag === 'function'
+    ) {
+        window.gtag('event', 'generate_lead', {
+            lead_source: 'website_enquiry'
+        });
+    }
+} catch(e) {}
+</script>
 </body>
 </html>
