@@ -118,7 +118,17 @@ document.addEventListener("DOMContentLoaded", function () {
 
         button.disabled = true;
         button.textContent = "Sending...";
-        status.textContent = "Please wait...";
+        status.textContent = "Submitting your enquiry securely. Please wait.";
+
+const controller = new AbortController();
+
+const waitingTimer = setTimeout(function () {
+    status.textContent = "Your enquiry is being processed. Please do not close this page.";
+}, 8000);
+
+const timeoutTimer = setTimeout(function () {
+    controller.abort();
+}, 45000);
 
         try {
             sessionStorage.removeItem("expert_enquiry_pending");
@@ -134,7 +144,7 @@ document.addEventListener("DOMContentLoaded", function () {
                 {
                     method: "POST",
                     headers: { "Accept": "application/json" },
-                    body: data
+                    body: data, signal: controller.signal
                 }
             );
 
@@ -153,9 +163,9 @@ document.addEventListener("DOMContentLoaded", function () {
                 }
             } catch (_) {}
 
-            window.location.href = "/thank-you.html";
+            clearTimeout(waitingTimer); clearTimeout(timeoutTimer); window.location.href = "/thank-you.html";
 
-        } catch (error) {
+        } catch (error) { clearTimeout(waitingTimer); clearTimeout(timeoutTimer);
             status.textContent =
                 "Submission could not be confirmed. Please contact us by email or WhatsApp before retrying.";
             button.disabled = false;
