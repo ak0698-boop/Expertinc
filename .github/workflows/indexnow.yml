@@ -1,0 +1,80 @@
+name: Automatic IndexNow Submission
+
+on:
+  workflow_run:
+    workflows: ["pages-build-deployment"]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: indexnow-submission
+  cancel-in-progress: false
+
+jobs:
+  indexnow:
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      github.event.workflow_run.conclusion == 'success'
+
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Submit URLs to IndexNow
+        shell: python
+        run: |
+          import urllib.request
+          import urllib.error
+          import xml.etree.ElementTree as ET
+          import json
+
+          host = "expertinc.in"
+          key = "15d9fc0d80544ec8b46ba1533891afb3"
+          base = "https://" + host
+          key_url = f"{base}/{key}.txt"
+
+          with urllib.request.urlopen(key_url, timeout=30) as r:
+              assert r.read().decode().strip() == key
+
+          with urllib.request.urlopen(
+              base + "/sitemap.xml", timeout=30
+          ) as r:
+              root = ET.fromstring(r.read())
+
+          ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
+
+          urls = list(dict.fromkeys(
+              node.text.strip()
+              for node in root.findall("s:url/s:loc", ns)
+              if node.text and node.text.startswith(base + "/")
+          ))
+
+          if not urls:
+              raise RuntimeError("No URLs found in sitemap")
+
+          payload = {
+              "host": host,
+              "key": key,
+              "keyLocation": key_url,
+              "urlList": urls
+          }
+
+          request = urllib.request.Request(
+              "https://api.indexnow.org/indexnow",
+              data=json.dumps(payload).encode("utf-8"),
+              headers={"Content-Type": "application/json; charset=utf-8"},
+              method="POST"
+          )
+
+          with urllib.request.urlopen(request, timeout=60) as response:
+              print("HTTP Status:", response.status)
+              print("URLs Submitted:", len(urls))
+
+              if response.status not in (200, 202):
+                  raise RuntimeError("IndexNow submission failed")
+
+          print("IndexNow submission completed")
