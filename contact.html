@@ -132,6 +132,7 @@ const timeoutTimer = setTimeout(function () {
 
         try {
             sessionStorage.removeItem("expert_enquiry_pending");
+            sessionStorage.removeItem("expert_lead_category");
         } catch (_) {}
 
         try {
@@ -159,6 +160,21 @@ const timeoutTimer = setTimeout(function () {
                 if (
                     localStorage.getItem("expertinc_analytics_consent") === "accepted"
                 ) {
+                    // Only a fixed dropdown category is stored for analytics.
+                    // Never send customer names, emails, phones or free-text details.
+                    const categoryField = form.querySelector('select[name="Category"]');
+                    const selected = categoryField && categoryField.selectedOptions[0];
+                    const allowed = selected ? selected.textContent.trim() : "Other";
+                    const fixedCategories = [
+                        "Enterprise Servers", "NAS & Enterprise Storage",
+                        "Firewall & Network Security", "TSplus Remote Access & Licensing",
+                        "Thin Clients - vCloudPoint / NComputing", "Endpoint Security",
+                        "Networking & Wireless", "Business Computers",
+                        "Software & Licensing", "Renewals & AMC",
+                        "IT Infrastructure Services", "Cyber Security", "Other"
+                    ];
+                    sessionStorage.setItem("expert_lead_category",
+                        fixedCategories.includes(allowed) ? allowed : "Other");
                     sessionStorage.setItem("expert_enquiry_pending", "1");
                 }
             } catch (_) {}
