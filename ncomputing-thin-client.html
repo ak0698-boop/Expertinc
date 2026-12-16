@@ -24,4 +24,21 @@ document.addEventListener('click', function(e) {
     }
 });
 </script>
-</body></html>
+<script id="expert-document-funnel-tracking">
+document.addEventListener("click", function(event) {
+    var section = event.target.closest("#official-technical-documents");
+    var link = event.target.closest("a[href]");
+    if (!section || !link || typeof window.gtag !== "function") return;
+    try {
+        if (localStorage.getItem("expertinc_analytics_consent") !== "accepted") return;
+        var href = link.getAttribute("href") || "";
+        var action = href.indexOf("/contact.html?product=") === 0
+            ? "product_quote_click" : (link.hasAttribute("target") ? "manufacturer_doc_click" : "");
+        if (!action) return;
+        window.gtag("event", action, {
+            product_family: "thin_clients",
+            source_section: "official_technical_documents"
+        });
+    } catch (_) {}
+});
+</script></body></html>
