@@ -1,35 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://expertinc.in/</loc></url>
+  <url><loc>https://expertinc.in/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://expertinc.in/products.html</loc></url>
-  <url><loc>https://expertinc.in/servers.html</loc></url>
-  <url><loc>https://expertinc.in/storage.html</loc></url>
-  <url><loc>https://expertinc.in/firewall.html</loc></url>
-  <url><loc>https://expertinc.in/endpoint.html</loc></url>
+  <url><loc>https://expertinc.in/servers.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://expertinc.in/storage.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://expertinc.in/firewall.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://expertinc.in/endpoint.html</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://expertinc.in/networking.html</loc></url>
   <url><loc>https://expertinc.in/computers.html</loc></url>
-  <url><loc>https://expertinc.in/software.html</loc></url>
+  <url><loc>https://expertinc.in/software.html</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://expertinc.in/renewals.html</loc></url>
   <url><loc>https://expertinc.in/it-services.html</loc></url>
-  <url><loc>https://expertinc.in/cyber-security.html</loc></url>
-  <url><loc>https://expertinc.in/contact.html</loc></url>
+  <url><loc>https://expertinc.in/cyber-security.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://expertinc.in/contact.html</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://expertinc.in/blog.html</loc></url>
   <url><loc>https://expertinc.in/server-sizing.html</loc></url>
   <url><loc>https://expertinc.in/nas-backup.html</loc></url>
   <url><loc>https://expertinc.in/firewall-renewal.html</loc></url>
   <url><loc>https://expertinc.in/privacy.html</loc></url>
-<url><loc>https://expertinc.in/vapt.html</loc></url><url><loc>https://expertinc.in/industries.html</loc></url><url><loc>https://expertinc.in/thin-clients.html</loc></url>
+<url><loc>https://expertinc.in/vapt.html</loc></url><url><loc>https://expertinc.in/industries.html</loc></url><url><loc>https://expertinc.in/thin-clients.html</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://expertinc.in/sophos-firewall.html</loc></url>
   <url><loc>https://expertinc.in/synology-nas.html</loc></url>
   <url><loc>https://expertinc.in/dell-poweredge-server.html</loc></url>
   <url><loc>https://expertinc.in/fortinet-firewall.html</loc></url>
-  <url><loc>https://expertinc.in/sophos-firewall-renewal.html</loc></url>
+  <url><loc>https://expertinc.in/sophos-firewall-renewal.html</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://expertinc.in/windows-server-license.html</loc></url>
   <url><loc>https://expertinc.in/hpe-proliant-server.html</loc></url>
   <url><loc>https://expertinc.in/ruckus-access-point.html</loc></url>
   <url><loc>https://expertinc.in/lenovo-thinksystem-server.html</loc></url>
-  <url><loc>https://expertinc.in/fortigate-firewall-renewal.html</loc></url>
-  <url><loc>https://expertinc.in/nas-server-price.html</loc></url>
+  <url><loc>https://expertinc.in/fortigate-firewall-renewal.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://expertinc.in/nas-server-price.html</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://expertinc.in/qnap-nas.html</loc></url>
   <url><loc>https://expertinc.in/synology-ds225-plus.html</loc></url>
   <url><loc>https://expertinc.in/synology-ds925-plus.html</loc></url>
@@ -38,9 +38,9 @@
   <url><loc>https://expertinc.in/enterprise-antivirus-renewal.html</loc></url>
   <url><loc>https://expertinc.in/server-amc-services.html</loc></url>
   <url><loc>https://expertinc.in/synology-nas-amc.html</loc></url>
-  <url><loc>https://expertinc.in/firewall-installation-services.html</loc></url>
+  <url><loc>https://expertinc.in/firewall-installation-services.html</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://expertinc.in/enterprise-wifi-solutions.html</loc></url>
-  <url><loc>https://expertinc.in/vcloudpoint-thin-client.html</loc></url>
-  <url><loc>https://expertinc.in/ncomputing-thin-client.html</loc></url>
+  <url><loc>https://expertinc.in/vcloudpoint-thin-client.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://expertinc.in/ncomputing-thin-client.html</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://expertinc.in/enterprise-data-backup.html</loc></url>
 </urlset>
