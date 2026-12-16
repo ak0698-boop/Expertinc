@@ -9,8 +9,22 @@
         preference = localStorage.getItem(key);
     } catch (e) {}
 
+    // Store only the first page path for this tab after analytics consent.
+    // Do not store query strings, search terms, customer details or referrers.
+    function rememberEntryPage() {
+        try {
+            if (preference !== "accepted") return;
+            if (sessionStorage.getItem("expert_seo_entry_page")) return;
+            var path = window.location.pathname || "/";
+            if (path === "/thank-you.html") return;
+            if (!/^\/[a-zA-Z0-9/_-]*(?:\.html)?$/.test(path)) return;
+            sessionStorage.setItem("expert_seo_entry_page", path.slice(0, 120));
+        } catch (e) {}
+    }
+
     function loadAnalytics() {
         if (loaded) return;
+        rememberEntryPage();
         loaded = true;
 
         window.dataLayer = window.dataLayer || [];
