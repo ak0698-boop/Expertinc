@@ -77,9 +77,11 @@ Our team will contact you shortly regarding your requirements.</p>
 try {
     var pending = sessionStorage.getItem('expert_enquiry_pending');
     var category = sessionStorage.getItem('expert_lead_category') || 'Other';
+    var entryPage = sessionStorage.getItem('expert_seo_entry_page') || 'unknown';
 
     sessionStorage.removeItem('expert_enquiry_pending');
     sessionStorage.removeItem('expert_lead_category');
+    sessionStorage.removeItem('expert_seo_entry_page');
 
     if (
         pending === '1' &&
@@ -88,7 +90,8 @@ try {
     ) {
         window.gtag('event', 'generate_lead', {
             lead_source: 'website_enquiry',
-            lead_category: category
+            lead_category: category,
+            lead_entry_page: entryPage
         });
     }
 } catch(e) {}
