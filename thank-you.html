@@ -76,8 +76,10 @@ Our team will contact you shortly regarding your requirements.</p>
 <script id="expert-conversion-tracking">
 try {
     var pending = sessionStorage.getItem('expert_enquiry_pending');
+    var category = sessionStorage.getItem('expert_lead_category') || 'Other';
 
     sessionStorage.removeItem('expert_enquiry_pending');
+    sessionStorage.removeItem('expert_lead_category');
 
     if (
         pending === '1' &&
@@ -85,7 +87,8 @@ try {
         typeof window.gtag === 'function'
     ) {
         window.gtag('event', 'generate_lead', {
-            lead_source: 'website_enquiry'
+            lead_source: 'website_enquiry',
+            lead_category: category
         });
     }
 } catch(e) {}
