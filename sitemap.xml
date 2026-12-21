@@ -2,9 +2,9 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://expertinc.in/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://expertinc.in/products.html</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://expertinc.in/servers.html</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://expertinc.in/storage.html</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://expertinc.in/firewall.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://expertinc.in/servers.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://expertinc.in/storage.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://expertinc.in/firewall.html</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://expertinc.in/endpoint.html</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://expertinc.in/networking.html</loc></url>
   <url><loc>https://expertinc.in/computers.html</loc></url>
@@ -19,20 +19,20 @@
   <url><loc>https://expertinc.in/firewall-renewal.html</loc></url>
   <url><loc>https://expertinc.in/privacy.html</loc></url>
 <url><loc>https://expertinc.in/vapt.html</loc></url><url><loc>https://expertinc.in/industries.html</loc></url><url><loc>https://expertinc.in/thin-clients.html</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://expertinc.in/sophos-firewall.html</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://expertinc.in/synology-nas.html</loc></url>
-  <url><loc>https://expertinc.in/dell-poweredge-server.html</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://expertinc.in/fortinet-firewall.html</loc></url>
+  <url><loc>https://expertinc.in/sophos-firewall.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://expertinc.in/synology-nas.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://expertinc.in/dell-poweredge-server.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://expertinc.in/fortinet-firewall.html</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://expertinc.in/sophos-firewall-renewal.html</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://expertinc.in/windows-server-license.html</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://expertinc.in/hpe-proliant-server.html</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://expertinc.in/ruckus-access-point.html</loc></url>
-  <url><loc>https://expertinc.in/lenovo-thinksystem-server.html</loc></url>
+  <url><loc>https://expertinc.in/hpe-proliant-server.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://expertinc.in/ruckus-access-point.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://expertinc.in/lenovo-thinksystem-server.html</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://expertinc.in/fortigate-firewall-renewal.html</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://expertinc.in/nas-server-price.html</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://expertinc.in/qnap-nas.html</loc></url>
+  <url><loc>https://expertinc.in/nas-server-price.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://expertinc.in/qnap-nas.html</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://expertinc.in/synology-ds225-plus.html</loc></url>
-  <url><loc>https://expertinc.in/synology-ds925-plus.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://expertinc.in/synology-ds925-plus.html</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://expertinc.in/sonicwall-firewall.html</loc></url>
   <url><loc>https://expertinc.in/sonicwall-firewall-renewal.html</loc></url>
   <url><loc>https://expertinc.in/enterprise-antivirus-renewal.html</loc></url>
@@ -43,5 +43,5 @@
   <url><loc>https://expertinc.in/vcloudpoint-thin-client.html</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://expertinc.in/ncomputing-thin-client.html</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://expertinc.in/enterprise-data-backup.html</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://expertinc.in/model-directory.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://expertinc.in/model-directory.html</loc><lastmod>2026-12-21</lastmod></url>
 </urlset>
