@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://expertinc.in/</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://expertinc.in/products.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://expertinc.in/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://expertinc.in/products.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://expertinc.in/servers.html</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://expertinc.in/storage.html</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://expertinc.in/firewall.html</loc><lastmod>2026-12-21</lastmod></url>
@@ -11,14 +11,14 @@
   <url><loc>https://expertinc.in/software.html</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://expertinc.in/renewals.html</loc></url>
   <url><loc>https://expertinc.in/it-services.html</loc></url>
-  <url><loc>https://expertinc.in/cyber-security.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://expertinc.in/cyber-security.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://expertinc.in/contact.html</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://expertinc.in/blog.html</loc></url>
   <url><loc>https://expertinc.in/server-sizing.html</loc></url>
   <url><loc>https://expertinc.in/nas-backup.html</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://expertinc.in/firewall-renewal.html</loc></url>
   <url><loc>https://expertinc.in/privacy.html</loc></url>
-<url><loc>https://expertinc.in/vapt.html</loc></url><url><loc>https://expertinc.in/industries.html</loc></url><url><loc>https://expertinc.in/thin-clients.html</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://expertinc.in/vapt.html</loc><lastmod>2026-12-28</lastmod></url><url><loc>https://expertinc.in/industries.html</loc></url><url><loc>https://expertinc.in/thin-clients.html</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://expertinc.in/sophos-firewall.html</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://expertinc.in/synology-nas.html</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://expertinc.in/dell-poweredge-server.html</loc><lastmod>2026-12-21</lastmod></url>
@@ -153,4 +153,13 @@
   <url><loc>https://expertinc.in/prtg-network-monitor.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://expertinc.in/vmware-vsphere.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://expertinc.in/veeam-data-cloud-microsoft-365.html</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://expertinc.in/managed-network-endpoint-security.html</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://expertinc.in/email-security.html</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://expertinc.in/ransomware-protection-backup.html</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://expertinc.in/identity-zero-trust-security.html</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://expertinc.in/soc-siem-mdr.html</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://expertinc.in/cloud-security-dlp.html</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://expertinc.in/cybersecurity-audit.html</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://expertinc.in/cybersecurity-incident-response.html</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://expertinc.in/security-awareness-training.html</loc><lastmod>2026-12-28</lastmod></url>
 </urlset>
